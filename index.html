@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HERO Media Player – One Player. Every Screen.</title>
+<meta name="description" content="HERO Media Player for Android, Android TV, iPhone, iPad, Windows, macOS and Linux. Every format, real HDR, Dolby &amp; DTS sound, offline AI subtitles, IPTV and styled anime subtitles.">
+<meta property="og:title" content="HERO Media Player – One Player. Every Screen.">
+<meta property="og:description" content="Every format, real HDR, Dolby &amp; DTS sound, offline AI subtitles. Free for Android, iOS, Windows, macOS and Linux.">
+<meta property="og:image" content="https://heromediaplayer.github.io/assets/hero-icon.png">
+<meta name="theme-color" content="#0d0e12">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0d0e12;--bg2:#121319;--card:#16171e;--card2:#1b1d24;--line:#262932;--line2:#323642;
+  --fg:#eef0f3;--muted:#9aa0ab;--faint:#6d7380;--ember:#ff5a2c;--ember2:#ff7a4d;--soft:#ffb38f;--gold:#ffb547;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1160px;margin:0 auto;padding:0 20px}
+/* glow */
+.glow{position:absolute;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+.glow:before{content:"";position:absolute;width:900px;height:900px;right:-300px;top:-380px;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,90,44,.22) 0%,rgba(255,90,44,.06) 40%,transparent 70%)}
+.glow:after{content:"";position:absolute;width:700px;height:700px;right:-120px;top:-260px;border-radius:50%;border:1px solid rgba(255,255,255,.05)}
+/* nav */
+nav{position:sticky;top:0;z-index:20;background:rgba(13,14,18,.78);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid rgba(255,255,255,.04)}
+nav .wrap{display:flex;align-items:center;height:64px;gap:24px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:900;letter-spacing:.14em;font-size:19px}
+.brand img{width:34px;height:34px}
+.brand span{background:linear-gradient(90deg,#fff,#ffd9b8);-webkit-background-clip:text;background-clip:text;color:transparent}
+nav .links{margin-left:auto;display:flex;gap:26px;font-size:14.5px;color:var(--muted);font-weight:500}
+nav .links a:hover{color:var(--fg)}
+.btn{display:inline-flex;align-items:center;gap:9px;font-weight:700;font-size:15px;border-radius:12px;padding:13px 20px;transition:transform .15s,background .15s,border-color .15s;white-space:nowrap}
+.btn:hover{transform:translateY(-1px)}
+.btn.primary{background:var(--ember);color:#fff;box-shadow:0 8px 28px rgba(255,90,44,.28)}
+.btn.primary:hover{background:#ff6a3c}
+.btn.ghost{border:1.5px solid var(--line2);color:var(--fg)}
+.btn.ghost:hover{border-color:var(--ember2)}
+.btn.sm{padding:8px 14px;font-size:13.5px;border-radius:10px}
+.btn svg{width:18px;height:18px;flex:none}
+/* hero */
+header{position:relative;padding:92px 0 70px}
+header .wrap{position:relative;z-index:1}
+.pill{display:inline-block;border:1.5px solid var(--ember);color:var(--ember2);font-weight:700;font-size:12.5px;letter-spacing:.16em;padding:6px 14px;border-radius:30px}
+h1{font-size:clamp(46px,8.4vw,104px);line-height:.98;letter-spacing:-.035em;font-weight:900;margin:22px 0 0}
+h1 .o{color:var(--ember)}
+.lead{font-size:clamp(17px,2.1vw,21px);color:#b7bcc6;max-width:720px;margin:26px 0 34px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.stats{display:flex;flex-wrap:wrap;gap:34px;margin-top:54px;color:var(--muted);font-size:14px}
+.stats b{display:block;color:var(--fg);font-size:26px;font-weight:800;letter-spacing:-.02em}
+/* sections */
+section{padding:76px 0;position:relative}
+.kicker{color:var(--ember2);font-weight:700;letter-spacing:.16em;font-size:12.5px;text-transform:uppercase}
+h2{font-size:clamp(30px,4.6vw,48px);line-height:1.08;letter-spacing:-.03em;margin:10px 0 12px;font-weight:800}
+.sub{color:var(--muted);max-width:640px;margin:0 0 38px;font-size:17px}
+/* downloads */
+.dl{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:16px}
+.card{background:linear-gradient(180deg,var(--card2),var(--card));border:1.5px solid var(--line);border-radius:20px;padding:24px;display:flex;flex-direction:column;position:relative}
+.card.rec{border-color:rgba(255,90,44,.55);box-shadow:0 0 0 4px rgba(255,90,44,.07)}
+.card .tag{position:absolute;top:18px;right:18px;font-size:11px;font-weight:700;letter-spacing:.12em;color:var(--soft);background:rgba(255,90,44,.14);padding:4px 9px;border-radius:20px;display:none}
+.card.rec .tag{display:block}
+.card .ic{width:46px;height:46px;stroke:var(--ember2);fill:none;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round;margin-bottom:14px}
+.card h3{margin:0;font-size:21px;font-weight:700;letter-spacing:-.01em}
+.card .what{color:var(--muted);font-size:14.5px;margin:4px 0 18px}
+.card .files{display:flex;flex-direction:column;gap:8px;margin-top:auto}
+.file{display:flex;align-items:center;gap:12px;background:rgba(255,255,255,.025);border:1px solid var(--line);border-radius:12px;padding:11px 14px;transition:border-color .15s,background .15s}
+.file:hover{border-color:var(--ember2);background:rgba(255,90,44,.06)}
+.file svg{width:18px;height:18px;stroke:var(--ember2);fill:none;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.file b{font-size:14.5px;font-weight:600;display:block;line-height:1.3}
+.file small{color:var(--faint);font-size:12.5px}
+.soon{display:flex;align-items:center;gap:10px;border:1px dashed var(--line2);border-radius:12px;padding:12px 14px;color:var(--soft);font-weight:600;font-size:14.5px}
+.note{color:var(--faint);font-size:12.8px;margin:12px 0 0;line-height:1.5}
+.note a{color:var(--soft);text-decoration:underline;text-underline-offset:2px}
+/* features */
+.feats{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
+.f{background:var(--card);border:1.5px solid var(--line);border-radius:18px;padding:22px}
+.f .fi{width:38px;height:38px;border-radius:11px;background:rgba(255,90,44,.12);display:grid;place-items:center;margin-bottom:14px}
+.f .fi svg{width:20px;height:20px;stroke:var(--ember2);fill:none;stroke-width:2.3;stroke-linecap:round;stroke-linejoin:round}
+.f b{font-size:17px;display:block;font-weight:700}
+.f span{color:var(--muted);font-size:14.5px;display:block;margin-top:5px;line-height:1.5}
+/* faq */
+.faq{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:14px}
+details{background:var(--card);border:1.5px solid var(--line);border-radius:16px;padding:18px 20px}
+summary{cursor:pointer;font-weight:700;font-size:16px;list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";color:var(--ember2);font-weight:800;font-size:20px;line-height:1}
+details[open] summary:after{content:"–"}
+details p{color:var(--muted);margin:12px 0 0;font-size:15px}
+/* telegram band */
+.band{background:linear-gradient(120deg,#1b130f,#141016 60%,#121319);border:1.5px solid rgba(255,90,44,.25);border-radius:24px;padding:38px;display:flex;flex-wrap:wrap;align-items:center;gap:24px;justify-content:space-between}
+.band h2{font-size:clamp(26px,3.4vw,36px);margin:0}
+.band p{color:var(--muted);margin:6px 0 0}
+footer{border-top:1px solid var(--line);padding:30px 0 44px;color:var(--faint);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between}
+footer a{color:var(--muted)} footer a:hover{color:var(--fg)}
+footer .fl{display:flex;gap:22px;flex-wrap:wrap}
+@media (max-width:720px){
+  nav .links{display:none}
+  header{padding:56px 0 46px}
+  section{padding:56px 0}
+  .stats{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+  .band{padding:26px}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="#"><img src="assets/hero-icon.png" alt=""><span>HERO</span></a>
+    <div class="links"><a href="#download">Download</a><a href="#features">Features</a><a href="#faq">FAQ</a><a href="https://t.me/ORGHeroOfficial">Telegram</a></div>
+    <a class="btn primary sm" href="#download" style="margin-left:auto" id="navdl">Download</a>
+  </div>
+</nav>
+
+<header>
+  <div class="glow"></div>
+  <div class="wrap">
+    <span class="pill">HERO MEDIA PLAYER</span>
+    <h1>One Player.<br><span class="o">Every Screen.</span></h1>
+    <p class="lead">Plays every video you have – 4K HDR, Dolby Atmos, DTS, anime with styled subtitles, IPTV and files on your PC – on your phone, TV, iPhone, iPad and computer. With offline AI subtitles and GPU picture enhancement.</p>
+    <div class="cta">
+      <a class="btn primary" href="#download" id="herodl"><span>See platforms</span></a>
+      <a class="btn ghost" href="https://t.me/ORGHeroOfficial"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 4 3 11l6 2.5L11 20l3.5-4.5L19 19z"/><path d="m9 13.5 7-5"/></svg>Join Telegram</a>
+    </div>
+    <div class="stats">
+      <div><b>500+</b>Video &amp; audio formats</div>
+      <div><b>7</b>Platforms</div>
+      <div><b>15</b>App languages</div>
+      <div><b>0</b>Data uploaded</div>
+    </div>
+  </div>
+</header>
+
+<section id="download">
+  <div class="wrap">
+    <div class="kicker">Download</div>
+    <h2>Get HERO for your device</h2>
+    <p class="sub">HERO is coming to every platform together. Your device is marked below – join Telegram to get it first.</p>
+    <div class="dl">
+
+      <div class="card" data-os="android">
+        <span class="tag">YOUR DEVICE</span>
+        <svg class="ic" viewBox="0 0 48 48"><rect x="13" y="4" width="22" height="40" rx="4"/><line x1="21" y1="38" x2="27" y2="38"/></svg>
+        <h3>Android &amp; Android TV</h3>
+        <div class="what">Phones, tablets, TVs, boxes &amp; projectors · Android 8+</div>
+        <div class="files">
+          <div class="soon"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Coming soon on Google Play</div>
+        </div>
+        <p class="note">HERO for Android is published only on Google Play. Join the <a href="https://t.me/ORGHeroOfficial">Telegram channel</a> to know the moment it is live.</p>
+      </div>
+
+      <div class="card" data-os="ios">
+        <span class="tag">YOUR DEVICE</span>
+        <svg class="ic" viewBox="0 0 48 48"><rect x="10" y="4" width="28" height="40" rx="6"/><line x1="20" y1="9" x2="28" y2="9"/></svg>
+        <h3>iPhone &amp; iPad</h3>
+        <div class="what">iOS / iPadOS 16 or newer</div>
+        <div class="files">
+          <div class="soon"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Coming soon</div>
+        </div>
+        <p class="note">Releasing together on all platforms. Join the <a href="https://t.me/ORGHeroOfficial">Telegram channel</a> to know the moment it is out.</p>
+      </div>
+
+      <div class="card" data-os="windows">
+        <span class="tag">YOUR DEVICE</span>
+        <svg class="ic" viewBox="0 0 48 48"><rect x="4" y="7" width="40" height="27" rx="3"/><path d="M16 42h16M20 34l-1.5 8M28 34l1.5 8"/></svg>
+        <h3>Windows</h3>
+        <div class="what">Windows 10 &amp; 11 · 64-bit</div>
+        <div class="files">
+          <div class="soon"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Coming soon</div>
+        </div>
+        <p class="note">Releasing together on all platforms. Join the <a href="https://t.me/ORGHeroOfficial">Telegram channel</a> to know the moment it is out.</p>
+      </div>
+
+      <div class="card" data-os="mac">
+        <span class="tag">YOUR DEVICE</span>
+        <svg class="ic" viewBox="0 0 48 48"><rect x="7" y="8" width="34" height="23" rx="3"/><path d="M3 38h42l-3-7H6z"/></svg>
+        <h3>macOS</h3>
+        <div class="what">Mac with Apple chip or Intel</div>
+        <div class="files">
+          <div class="soon"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Coming soon</div>
+        </div>
+        <p class="note">Releasing together on all platforms. Join the <a href="https://t.me/ORGHeroOfficial">Telegram channel</a> to know the moment it is out.</p>
+      </div>
+
+      <div class="card" data-os="linux">
+        <span class="tag">YOUR DEVICE</span>
+        <svg class="ic" viewBox="0 0 48 48"><rect x="5" y="8" width="38" height="30" rx="3"/><path d="m13 18 6 5-6 5M23 29h10"/></svg>
+        <h3>Linux</h3>
+        <div class="what">64-bit PCs · most distributions</div>
+        <div class="files">
+          <div class="soon"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Coming soon</div>
+        </div>
+        <p class="note">Releasing together on all platforms. Join the <a href="https://t.me/ORGHeroOfficial">Telegram channel</a> to know the moment it is out.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section id="features">
+  <div class="wrap">
+    <div class="kicker">Features</div>
+    <h2>Everything a movie night needs</h2>
+    <p class="sub">Built for real collections: big files, many sound tracks, subtitles in every language and old movies that deserve a better picture.</p>
+    <div class="feats">
+      <div class="f"><div class="fi"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m10 9 5 3-5 3z"/></svg></div><b>Plays everything</b><span>4K, HDR10, HLG, AV1, H.266, ProRes, WMV, RMVB, VOB, Blu-ray M2TS – 500+ formats.</span></div>
+      <div class="f"><div class="fi"><svg viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16 9a4 4 0 0 1 0 6M19 6a8 8 0 0 1 0 12"/></svg></div><b>Cinema sound</b><span>Dolby Atmos, TrueHD and DTS-HD passthrough to your soundbar, 10-band EQ, dialogue boost, volume up to 200%.</span></div>
+      <div class="f"><div class="fi"><svg viewBox="0 0 24 24"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M6 6l2 2M16 16l2 2M6 18l2-2M16 8l2-2"/><circle cx="12" cy="12" r="3.5"/></svg></div><b>HERO Clarity &amp; Toon</b><span>Real-time GPU enhancement: sharper movies and cleaner anime lines, plus old-film restore and deband.</span></div>
+      <div class="f"><div class="fi"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 15h4M13 15h4M7 11h10"/></svg></div><b>Offline AI subtitles</b><span>Make subtitles for any video on your own device – Hindi, English and many more, translation to English included.</span></div>
+      <div class="f"><div class="fi"><svg viewBox="0 0 24 24"><path d="M4 18 9 6l5 12M6 14h6M15 10h5M17.5 8v10"/></svg></div><b>Styled anime subtitles</b><span>ASS / SSA shown exactly as made – signs, karaoke, colours and fonts inside MKV files.</span></div>
+      <div class="f"><div class="fi"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M8 3l4 3 4-3"/></svg></div><b>IPTV &amp; My Links</b><span>M3U lists and live streams with auto quality, favourite channels and every link you open saved for next time.</span></div>
+      <div class="f"><div class="fi"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></div><b>PC &amp; NAS folders</b><span>Play straight from Windows shares (SMB), WebDAV and FTP over Wi-Fi – no copying.</span></div>
+      <div class="f"><div class="fi"><svg viewBox="0 0 24 24"><path d="M3 18a3 3 0 0 1 3 3M3 14a7 7 0 0 1 7 7M3 10a11 11 0 0 1 11 11"/><path d="M7 5h12a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2h-3"/></svg></div><b>Cast to TV</b><span>Send videos to Chromecast and Google TV; your phone becomes the remote.</span></div>
+      <div class="f"><div class="fi"><svg viewBox="0 0 24 24"><path d="M5 5v14M19 5v14M9 12h6"/><path d="m13 9 3 3-3 3"/></svg></div><b>Skip intro &amp; ending</b><span>One tap to skip openings, recaps and credits – from chapters and online anime skip times.</span></div>
+      <div class="f"><div class="fi"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><b>Smart playback</b><span>Resume where you stopped, sleep timer, hold for 2× speed, seek preview, background play.</span></div>
+      <div class="f"><div class="fi"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="9" rx="1.5"/><path d="M3 16h7M3 20h7M14 16h7M14 20h7"/></svg></div><b>Beautiful library</b><span>Folders and videos like a gallery, series posters, search, grid or list view.</span></div>
+      <div class="f"><div class="fi"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></div><b>Your language</b><span>हिन्दी, اردو, English, Español, Português, Bahasa Indonesia, العربية, Русский, Türkçe and more.</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="kicker">FAQ</div>
+    <h2>Good to know</h2>
+    <div class="faq" style="margin-top:30px">
+      <details><summary>Is HERO free?</summary><p>Yes. HERO is free on every platform. On Android, the free version shows a few ads; a one-time HERO Pro purchase removes them. iOS and desktop have no ads.</p></details>
+      <details><summary>Is it safe?</summary><p>HERO plays the files and links you open and keeps your library on your device. Get it only from Google Play, this website or our Telegram channel.</p></details>
+      <details><summary>Does HERO come with channels or movies?</summary><p>No. HERO is a player. It plays your own files and the streams or IPTV lists you add yourself.</p></details>
+      <details><summary>Where do I get help or report a bug?</summary><p>Write to us on Telegram: <a href="https://t.me/ORGHeroOfficial" style="color:var(--soft)">t.me/ORGHeroOfficial</a>. Updates are announced there first.</p></details>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:10px">
+  <div class="wrap">
+    <div class="band">
+      <div><h2>Join HERO on Telegram</h2><p>New versions, tips and the Google Play launch – first on the channel.</p></div>
+      <a class="btn primary" href="https://t.me/ORGHeroOfficial">t.me/ORGHeroOfficial</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div>© 2026 ORGHero · HERO Media Player</div>
+    <div class="fl"><a href="HERO-Media-Player/privacy.html">Privacy Policy</a><a href="https://t.me/ORGHeroOfficial">Telegram</a><a href="#download">Download</a></div>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var ua = navigator.userAgent || "", p = (navigator.platform || "");
+  var os = /android/i.test(ua) ? "android" : /iphone|ipad|ipod/i.test(ua) || (p === "MacIntel" && navigator.maxTouchPoints > 1) ? "ios"
+         : /win/i.test(p) || /windows/i.test(ua) ? "windows" : /mac/i.test(p) ? "mac" : /linux/i.test(p) ? "linux" : "";
+  if (!os) return;
+  var card = document.querySelector('.card[data-os="' + os + '"]');
+  if (!card) return;
+  card.classList.add("rec");
+  card.parentNode.insertBefore(card, card.parentNode.firstChild);
+})();
+</script>
+</body>
+</html>
