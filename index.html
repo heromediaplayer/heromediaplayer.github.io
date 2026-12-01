@@ -108,6 +108,12 @@ footer .fl{display:flex;gap:22px;flex-wrap:wrap}
   .stats{display:grid;grid-template-columns:1fr 1fr;gap:20px}
   .band{padding:26px}
 }
+.shots{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 2px 14px;margin-top:26px;-webkit-overflow-scrolling:touch}
+.shots img{height:440px;width:auto;border-radius:18px;border:1.5px solid var(--line);scroll-snap-align:start;flex:none}
+.desk{margin-top:22px;border-radius:16px;border:1.5px solid var(--line);width:100%;max-width:960px;display:block}
+.vid{position:relative;max-width:960px;aspect-ratio:16/9;margin-top:22px;border-radius:16px;overflow:hidden;border:1.5px solid var(--line);background:#000}
+.vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+@media (max-width:720px){.shots img{height:360px}}
 </style>
 </head>
 <body>
@@ -115,7 +121,7 @@ footer .fl{display:flex;gap:22px;flex-wrap:wrap}
 <nav>
   <div class="wrap">
     <a class="brand" href="#"><img src="assets/hero-icon.png" alt=""><span>HERO</span></a>
-    <div class="links"><a href="#download">Download</a><a href="#features">Features</a><a href="#faq">FAQ</a><a href="https://t.me/heromediaplayer">Telegram</a></div>
+    <div class="links"><a href="#download">Download</a><a href="#screens">Screens</a><a href="#features">Features</a><a href="#faq">FAQ</a><a href="https://t.me/heromediaplayer">Telegram</a></div>
     <a class="btn primary sm" href="#download" style="margin-left:auto" id="navdl">Download</a>
   </div>
 </nav>
@@ -202,6 +208,27 @@ footer .fl{display:flex;gap:22px;flex-wrap:wrap}
       </div>
 
     </div>
+  </div>
+</section>
+
+<section id="screens">
+  <div class="wrap">
+    <div class="kicker">See it in action</div>
+    <h2>The player, up close</h2>
+    <p class="sub">Real screens from HERO – the library, the player, HERO Clarity, sound and subtitle tools.</p>
+    <div class="shots">
+      <img src="assets/shots/hero-1.webp" alt="HERO Media Player screen 1" loading="lazy" width="540" height="960">
+      <img src="assets/shots/hero-2.webp" alt="HERO Media Player screen 2" loading="lazy" width="540" height="960">
+      <img src="assets/shots/hero-3.webp" alt="HERO Media Player screen 3" loading="lazy" width="540" height="960">
+      <img src="assets/shots/hero-4.webp" alt="HERO Media Player screen 4" loading="lazy" width="540" height="960">
+      <img src="assets/shots/hero-5.webp" alt="HERO Media Player screen 5" loading="lazy" width="540" height="960">
+      <img src="assets/shots/hero-6.webp" alt="HERO Media Player screen 6" loading="lazy" width="540" height="960">
+      <img src="assets/shots/hero-7.webp" alt="HERO Media Player screen 7" loading="lazy" width="540" height="960">
+      <img src="assets/shots/hero-8.webp" alt="HERO Media Player screen 8" loading="lazy" width="540" height="960">
+    </div>
+    <img class="desk" src="assets/shots/hero-desktop.webp" alt="HERO Media Player on Windows, Mac and Linux" loading="lazy" width="960" height="600">
+    <div class="vid"><iframe src="https://www.youtube-nocookie.com/embed/q0_V0YBg9H0" title="HERO Media Player – One Player. Every Screen." loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+    <p class="note" style="margin-top:10px">Film scenes: "Sintel", "Big Buck Bunny" and "Tears of Steel" © Blender Foundation | blender.org (CC BY).</p>
   </div>
 </section>
 
