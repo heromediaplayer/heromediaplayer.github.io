@@ -15,6 +15,8 @@ h1{font-size:28px;line-height:1.25;margin:0 0 4px}
 h2{font-size:18px;margin:28px 0 6px;padding-top:20px;border-top:1px solid var(--line)}
 p{margin:0 0 10px}
 a{color:var(--accent)}
+ul{margin:0 0 10px;padding-left:22px}
+code{font-size:14px}
 .brand{font-weight:700;letter-spacing:.08em;color:var(--accent);font-size:13px;margin-bottom:12px}
 </style>
 </head>
@@ -22,7 +24,7 @@ a{color:var(--accent)}
 <main>
 <div class="brand">HERO MEDIA PLAYER</div>
 <h1>Privacy Policy</h1>
-<p class="date">Last updated: 1 December 2026</p>
+<p class="date">Last updated: 3 December 2026</p>
 <p>HERO Media Player ("HERO", "the app") is developed by HERO Media Labs. This policy explains what information the app uses and why.</p>
 
 <h2>1. Your media stays on your device</h2>
@@ -43,6 +45,18 @@ a{color:var(--accent)}
 <h2>3c. Subtitle search and AI subtitle models</h2>
 <p>When you search for subtitles online, HERO sends the search to OpenSubtitles.com (api.opensubtitles.com): the title (taken from the file name or typed by you), optional year and language, and a "hash" calculated from the video file so the right subtitles can be matched. The video itself is never uploaded. If you choose to sign in with your own OpenSubtitles account, your username and password are sent only to OpenSubtitles. When you first use AI subtitles, the speech model is downloaded from Hugging Face (huggingface.co); nothing about you or your files is sent.</p>
 
+<h2>3d. Google Drive</h2>
+<p><strong>Shared links.</strong> When you open a Google Drive link or folder that is shared as "Anyone with the link", HERO asks Google Drive for that file or folder list directly from your device. You do not sign in for this.</p>
+<p><strong>Signing in with Google (optional).</strong> If you choose "Google Drive" &rarr; "Sign in with Google", HERO asks Google for two permissions: <em>see and download your Google Drive files</em> (read-only, <code>drive.readonly</code>) and <em>see your email address</em>. HERO uses them only to:</p>
+<ul>
+<li>list the folders, videos, audio and subtitle files in My Drive and "Shared with me" so you can pick one;</li>
+<li>stream the video or audio you tap, and load a subtitle file with the same name, for playback inside the app;</li>
+<li>show which Google account is signed in.</li>
+</ul>
+<p>HERO never uploads, changes, moves, shares or deletes anything in your Drive. File names and contents go straight from Google to your device: HERO has no server, and no Google user data is sent to us or to anyone else. Your Drive data is not used for advertising, is not sold, is not used to train any AI or machine-learning model, and is not read by people. The sign-in token is stored only on your device (Android: Google Play services and app storage; iPhone / iPad: the Keychain). Videos are streamed, not saved; a subtitle file is kept in the app's temporary cache only while you watch.</p>
+<p>You can stop this at any time with "Sign out" in the Google Drive screen, which also cancels HERO's access with Google, or from your Google Account at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>. Uninstalling the app deletes everything HERO kept on the device.</p>
+<p>HERO Media Player's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+
 <h2>4. Advertising (free version)</h2>
 <p>The free version shows ads from Google AdMob. To show and measure ads, Google may collect your device's advertising ID, IP address, approximate location derived from it, and basic device information. In the EEA, the UK and Switzerland the app asks for your consent first, using Google's consent form, and you can change your choice at any time in Settings &rarr; Advanced &rarr; Ad privacy choices. You can also reset or delete your advertising ID in your Android settings. Google's use of this data is described at <a href="https://policies.google.com/technologies/ads">policies.google.com/technologies/ads</a>.</p>
 
@@ -56,7 +70,7 @@ a{color:var(--accent)}
 <p>HERO is not directed at children under 13 and we do not knowingly collect information from them.</p>
 
 <h2>8. Data sharing and selling</h2>
-<p>We do not sell personal information. Apart from Google AdMob and Google Play as described above, no data is shared with third parties.</p>
+<p>We do not sell personal information. Apart from Google AdMob and Google Play as described above, no data is shared with third parties. Data from your Google Drive is never shared with anyone (see 3d).</p>
 
 <h2>9. Changes</h2>
 <p>If this policy changes, the new version will be posted on this page with a new date.</p>
