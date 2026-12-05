@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://heromediaplayer.com/sitemap.xml
