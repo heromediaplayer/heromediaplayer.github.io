@@ -117,9 +117,6 @@ footer a{color:var(--muted)} footer a:hover{color:var(--fg)}
 footer .fl{display:flex;gap:22px;flex-wrap:wrap}
 @media (max-width:720px){
   nav .links{display:none}
-  .herovis .hv-d{display:none}
-  .herovis .hv-m{display:block}
-  .herovis{max-width:420px}
   header{padding:56px 0 46px}
   section{padding:56px 0}
   .stats{display:grid;grid-template-columns:1fr 1fr;gap:20px}
@@ -162,7 +159,8 @@ footer .fl{display:flex;gap:22px;flex-wrap:wrap}
   .specs .k{border-bottom:1px solid var(--line)}
 }
 
-.social{display:flex;gap:14px;margin-top:14px}.social a{color:var(--muted);display:inline-flex}.social a:hover{color:var(--ember2)}.social svg{width:22px;height:22px}</style>
+.social{display:flex;gap:14px;margin-top:14px}.social a{color:var(--muted);display:inline-flex}.social a:hover{color:var(--ember2)}.social svg{width:22px;height:22px}
+@media (max-width:720px){.herovis{max-width:430px}.herovis .hv-d{display:none}.herovis .hv-m{display:block}}</style>
 </head>
 <body>
 
