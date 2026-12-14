@@ -117,6 +117,9 @@ footer a{color:var(--muted)} footer a:hover{color:var(--fg)}
 footer .fl{display:flex;gap:22px;flex-wrap:wrap}
 @media (max-width:720px){
   nav .links{display:none}
+  .herovis .hv-d{display:none}
+  .herovis .hv-m{display:block}
+  .herovis{max-width:420px}
   header{padding:56px 0 46px}
   section{padding:56px 0}
   .stats{display:grid;grid-template-columns:1fr 1fr;gap:20px}
@@ -132,6 +135,7 @@ footer .fl{display:flex;gap:22px;flex-wrap:wrap}
 /* hero visual */
 .herovis{margin:48px auto 0;max-width:1060px}
 .herovis img{width:100%;display:block;filter:drop-shadow(0 34px 70px rgba(0,0,0,.55))}
+.herovis .hv-m{display:none;max-width:420px;margin:0 auto}
 /* showcase */
 .show{display:grid;grid-template-columns:1.05fr .95fr;gap:54px;align-items:center;margin:0 0 76px}
 .show:last-child{margin-bottom:0}
@@ -186,7 +190,7 @@ footer .fl{display:flex;gap:22px;flex-wrap:wrap}
       <div><b>15</b>App languages</div>
       <div><b>0</b>Data uploaded</div>
     </div>
-    <div class="herovis"><img src="assets/hero-devices.png" alt="HERO Media Player on laptop and phone" loading="lazy"></div>
+    <div class="herovis"><img class="hv-d" src="assets/hero-devices.png" alt="HERO Media Player on TV, laptop and phone" loading="lazy"><img class="hv-m" src="assets/hero-devices-m.png" alt="HERO Media Player on TV and phone" loading="lazy"></div>
   </div>
 </header>
 
