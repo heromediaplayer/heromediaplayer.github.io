@@ -124,7 +124,12 @@ footer .fl{display:flex;gap:22px;flex-wrap:wrap}
 }
 .shots{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 2px 14px;margin-top:26px;-webkit-overflow-scrolling:touch}
 .shots img{height:440px;width:auto;border-radius:18px;border:1.5px solid var(--line);scroll-snap-align:start;flex:none}
-.desk{margin-top:22px;border-radius:16px;border:1.5px solid var(--line);width:100%;max-width:960px;display:block}
+.deskframe{max-width:960px;margin:24px auto 0;border:1.5px solid var(--line);border-radius:16px;overflow:hidden;background:#14151b;box-shadow:0 26px 64px rgba(0,0,0,.5)}
+.deskframe .bar{display:flex;align-items:center;gap:8px;padding:12px 15px;border-bottom:1px solid var(--line);background:#16171e}
+.deskframe .bar i{width:11px;height:11px;border-radius:50%;background:#3a3d46}
+.deskframe .bar i:nth-child(1){background:#ff5f57}.deskframe .bar i:nth-child(2){background:#febc2e}.deskframe .bar i:nth-child(3){background:#28c840}
+.deskframe .bar b{margin-left:10px;font-size:12.5px;color:var(--faint);font-weight:600;letter-spacing:.02em}
+.deskframe img{width:100%;display:block}
 .vid{position:relative;max-width:960px;aspect-ratio:16/9;margin-top:22px;border-radius:16px;overflow:hidden;border:1.5px solid var(--line);background:#000}
 .vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 @media (max-width:720px){.shots img{height:360px}}
@@ -273,7 +278,7 @@ footer .fl{display:flex;gap:22px;flex-wrap:wrap}
       <img src="assets/shots/hero-7.webp" alt="HERO Media Player for Android and iPhone – screenshot 7" loading="lazy" width="540" height="960">
       <img src="assets/shots/hero-8.webp" alt="HERO Media Player for Android and iPhone – screenshot 8" loading="lazy" width="540" height="960">
     </div>
-    <img class="desk" src="assets/shots/hero-desktop.webp" alt="HERO Media Player on Windows, Mac and Linux" loading="lazy" width="960" height="600">
+    <div class="deskframe"><div class="bar"><i></i><i></i><i></i><b>HERO Media Player — Windows · macOS · Linux</b></div><img src="assets/shots/hero-desktop.webp" alt="HERO Media Player on Windows, Mac and Linux" loading="lazy" width="960" height="600"></div>
     <div class="vid"><iframe src="https://www.youtube-nocookie.com/embed/q0_V0YBg9H0" title="HERO Media Player – One Player. Every Screen." loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
     <p class="note" style="margin-top:10px">Film scenes: "Sintel", "Big Buck Bunny", "Tears of Steel" and "Cosmos Laundromat" © Blender Foundation | blender.org (CC BY).</p>
   </div>
