@@ -128,6 +128,36 @@ footer .fl{display:flex;gap:22px;flex-wrap:wrap}
 .vid{position:relative;max-width:960px;aspect-ratio:16/9;margin-top:22px;border-radius:16px;overflow:hidden;border:1.5px solid var(--line);background:#000}
 .vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 @media (max-width:720px){.shots img{height:360px}}
+
+/* hero visual */
+.herovis{margin:48px auto 0;max-width:1060px}
+.herovis img{width:100%;display:block;filter:drop-shadow(0 34px 70px rgba(0,0,0,.55))}
+/* showcase */
+.show{display:grid;grid-template-columns:1.05fr .95fr;gap:54px;align-items:center;margin:0 0 76px}
+.show:last-child{margin-bottom:0}
+.show.rev .txt{order:2}
+.show .txt h3{font-size:clamp(24px,3.2vw,34px);font-weight:800;letter-spacing:-.02em;margin:10px 0 12px}
+.show .txt p{color:var(--muted);font-size:16.5px;margin:0 0 18px;line-height:1.6}
+.show .txt ul{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.show .txt li{display:flex;gap:10px;color:#cfd3da;font-size:15px}
+.show .txt li svg{width:18px;height:18px;stroke:var(--ember2);fill:none;stroke-width:2.8;stroke-linecap:round;stroke-linejoin:round;flex:none;margin-top:2px}
+.show .media{display:flex;justify-content:center}
+.show .phone{width:270px;max-width:68vw;border-radius:30px;border:1.5px solid var(--line2);box-shadow:0 26px 60px rgba(0,0,0,.5);background:#16171e;padding:10px;position:relative}
+.show .phone:before{content:"";position:absolute;inset:-30px;background:radial-gradient(circle at 50% 40%,rgba(255,90,44,.14),transparent 60%);z-index:-1}
+.show .phone img{width:100%;border-radius:22px;display:block}
+/* specs */
+.specs{border:1.5px solid var(--line);border-radius:20px;overflow:hidden}
+.specs .row{display:grid;grid-template-columns:210px 1fr;border-top:1px solid var(--line)}
+.specs .row:first-child{border-top:0}
+.specs .k{background:rgba(255,255,255,.02);padding:16px 22px;font-weight:700;font-size:14.5px;color:var(--soft)}
+.specs .v{padding:16px 22px;color:var(--muted);font-size:14.5px;line-height:1.7}
+@media (max-width:860px){
+  .show{grid-template-columns:1fr;gap:26px;margin-bottom:54px}
+  .show.rev .txt{order:0}
+  .specs .row{grid-template-columns:1fr}
+  .specs .k{border-bottom:1px solid var(--line)}
+}
+
 .social{display:flex;gap:14px;margin-top:14px}.social a{color:var(--muted);display:inline-flex}.social a:hover{color:var(--ember2)}.social svg{width:22px;height:22px}</style>
 </head>
 <body>
@@ -135,7 +165,7 @@ footer .fl{display:flex;gap:22px;flex-wrap:wrap}
 <nav>
   <div class="wrap">
     <a class="brand" href="#"><img src="assets/hero-icon.png" alt="HERO Media Player"><span>HERO</span></a>
-    <div class="links"><a href="#download">Download</a><a href="#screens">Screens</a><a href="#features">Features</a><a href="#faq">FAQ</a><a href="#privacy">Privacy</a><a href="https://t.me/heromediaplayer">Telegram</a></div>
+    <div class="links"><a href="#download">Download</a><a href="#screens">Screens</a><a href="#features">Features</a><a href="#specs">Specs</a><a href="#faq">FAQ</a><a href="#privacy">Privacy</a><a href="https://t.me/heromediaplayer">Telegram</a></div>
     <a class="btn primary sm" href="#download" style="margin-left:auto" id="navdl">Download</a>
   </div>
 </nav>
@@ -156,6 +186,7 @@ footer .fl{display:flex;gap:22px;flex-wrap:wrap}
       <div><b>15</b>App languages</div>
       <div><b>0</b>Data uploaded</div>
     </div>
+    <div class="herovis"><img src="assets/hero-devices.png" alt="HERO Media Player on laptop and phone" loading="lazy"></div>
   </div>
 </header>
 
@@ -266,6 +297,73 @@ footer .fl{display:flex;gap:22px;flex-wrap:wrap}
       <div class="f"><div class="fi"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><b>Smart Playback</b><span>Resume where you stopped, sleep timer, hold for 2× speed, seek preview, background play.</span></div>
       <div class="f"><div class="fi"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="9" rx="1.5"/><path d="M3 16h7M3 20h7M14 16h7M14 20h7"/></svg></div><b>Beautiful Library</b><span>Folders and videos like a gallery, search, grid or list view, and "continue watching".</span></div>
       <div class="f"><div class="fi"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></div><b>Your Language</b><span>हिन्दी, اردو, English, Español, Português, Bahasa Indonesia, العربية, Русский, Türkçe and more.</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="why">
+  <div class="wrap">
+    <div class="kicker">Why HERO</div>
+    <h2>Made to look and sound its best</h2>
+    <p class="sub">Real collections deserve a real player – big files, every format, true HDR and the right subtitles, on whatever screen you own.</p>
+
+    <div class="show">
+      <div class="txt">
+        <div class="kicker">Google Drive</div>
+        <h3>Your whole Drive, streamed</h3>
+        <p>Sign in with Google and play straight from My Drive and Shared drives. Even huge 4K files start right away – no download, no waiting.</p>
+        <ul>
+          <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Shared drives and search across everything</li>
+          <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Read-only – HERO never changes or deletes your files</li>
+          <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Hit a limit? One tap plays from your own account</li>
+        </ul>
+      </div>
+      <div class="media"><div class="phone"><img src="assets/shots/hero-3.webp" alt="HERO library with Google Drive" loading="lazy"></div></div>
+    </div>
+
+    <div class="show rev">
+      <div class="txt">
+        <div class="kicker">Picture &amp; Sound</div>
+        <h3>True cinema, on your screen</h3>
+        <p>Real HDR and Dolby Vision on an HDR display, Dolby Atmos, TrueHD and DTS-HD passthrough to your soundbar, plus real-time GPU picture enhancement.</p>
+        <ul>
+          <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>HDR10, HDR10+, HLG and Dolby Vision</li>
+          <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Dolby &amp; DTS passthrough, 10-band EQ, dialogue boost</li>
+          <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Sharper movies and cleaner anime with HERO enhance</li>
+        </ul>
+      </div>
+      <div class="media"><div class="phone"><img src="assets/shots/hero-7.webp" alt="HERO player with HDR and Dolby" loading="lazy"></div></div>
+    </div>
+
+    <div class="show">
+      <div class="txt">
+        <div class="kicker">Subtitles</div>
+        <h3>Subtitles done right</h3>
+        <p>Make subtitles for any video right on your device, and see styled anime subtitles exactly as the creators made them.</p>
+        <ul>
+          <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Offline AI subtitles in many languages, with English translation</li>
+          <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>ASS / SSA signs, karaoke, colours and fonts inside MKV</li>
+          <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Online subtitle search built in</li>
+        </ul>
+      </div>
+      <div class="media"><div class="phone"><img src="assets/shots/hero-6.webp" alt="HERO styled subtitles" loading="lazy"></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="specs">
+  <div class="wrap">
+    <div class="kicker">Specs</div>
+    <h2>Plays practically everything</h2>
+    <p class="sub">A quick look at what HERO handles out of the box.</p>
+    <div class="specs">
+      <div class="row"><div class="k">Video</div><div class="v">H.264, HEVC (H.265), H.266 (VVC), AV1, VP9, MPEG-2/4, ProRes, VC-1 · up to 4K and 8K · 10-bit</div></div>
+      <div class="row"><div class="k">HDR</div><div class="v">HDR10, HDR10+, HLG and Dolby Vision (profiles 5, 7, 8)</div></div>
+      <div class="row"><div class="k">Audio</div><div class="v">Dolby Atmos, Dolby Digital / Plus, TrueHD, DTS, DTS-HD, DTS:X, AC-4, AAC, FLAC, Opus · passthrough &amp; downmix</div></div>
+      <div class="row"><div class="k">Subtitles</div><div class="v">SRT, ASS / SSA (styled), VTT, PGS, DVB · offline AI subtitles · online search</div></div>
+      <div class="row"><div class="k">Containers</div><div class="v">MKV, MP4, MOV, AVI, TS, M2TS, WMV, RMVB, VOB, FLV, WebM, Blu-ray folders &amp; ISO</div></div>
+      <div class="row"><div class="k">Network</div><div class="v">Google Drive, WebDAV, SMB, FTP, HTTP(S), M3U / IPTV · Chromecast &amp; Google TV</div></div>
+      <div class="row"><div class="k">Platforms</div><div class="v">Android, Android TV, iPhone, iPad, Windows, macOS, Linux</div></div>
     </div>
   </div>
 </section>
