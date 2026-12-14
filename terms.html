@@ -18,12 +18,16 @@ h1{font-size:28px;line-height:1.25;margin:0 0 4px}
 h2{font-size:18px;margin:28px 0 6px;padding-top:20px;border-top:1px solid var(--line)}
 p{margin:0 0 10px}
 a{color:var(--accent)}
-.brand{font-weight:700;letter-spacing:.08em;color:var(--accent);font-size:13px;margin-bottom:12px}
+.topbar{display:flex;align-items:center;gap:10px;margin-bottom:20px}
+.topbar img{width:30px;height:30px;border-radius:7px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:.08em;color:var(--accent);font-size:13px;text-decoration:none}
+.home{margin-left:auto;font-size:14px;color:var(--muted);text-decoration:none;border:1px solid var(--line);border-radius:8px;padding:6px 12px}
+.home:hover{color:var(--fg)}
 </style>
 </head>
 <body>
 <main>
-<div class="brand">HERO MEDIA PLAYER</div>
+<div class="topbar"><a class="brand" href="index.html"><img src="assets/hero-icon.png" alt="HERO Media Player">HERO MEDIA PLAYER</a><a class="home" href="index.html">← Home</a></div>
 <h1>Terms of Service</h1>
 <p class="date">Last updated: 1 December 2026</p>
 <p>These terms apply to HERO Media Player ("HERO", "the app") on Android, Android TV, iPhone, iPad, Windows, macOS and Linux. HERO is developed by HERO Media Labs. By installing or using HERO you agree to these terms.</p>
