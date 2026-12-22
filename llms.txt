@@ -10,6 +10,10 @@
 - Offline AI subtitles made on-device (Hindi, English and many languages), with translation to English
 - Network playback from Windows shares (SMB), WebDAV and FTP; Chromecast and Google TV casting
 - IPTV and M3U playlists; styled ASS/SSA anime subtitles; skip intro and ending; resume and smart playback
+- Blu-ray discs: .iso images and BDMV folders with a simple Blu-ray menu (titles, chapters, disc languages)
+- Protected DASH / HLS links with Widevine, PlayReady or ClearKey; per-link User-Agent, Referer, Origin and Cookie
+- Save Offline (download a video to the phone); send a video from phone to TV; resume for cloud and online links
+- Zoom and automatic black-bar removal, playback speed, screenshots, favourites and library sorting, full media info
 - Works the same on phone, tablet, Android TV, Chromebook, iPhone and desktop
 
 ## Pricing
