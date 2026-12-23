@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HERO Media Player – Help And Quick Fixes</title>
+<meta name="description" content="Quick fixes for HERO Media Player: no sound with Dolby TrueHD or DTS, judder or stutter on Android TV, Google Drive, Blu-ray, subtitles, HERO Pro and how to send a log.">
+<link rel="canonical" href="https://heroplayer.app/help.html">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<style>
+:root{--bg:#ffffff;--fg:#1b1d22;--muted:#5d6470;--line:#e3e6ea;--accent:#c8961e;--card:#f6f7f9}
+@media (prefers-color-scheme:dark){:root{--bg:#111317;--fg:#e8eaed;--muted:#9aa1ab;--line:#2a2e35;--accent:#e2b247;--card:#181b20}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:760px;margin:0 auto;padding:40px 16px 64px}
+h1{font-size:28px;line-height:1.25;margin:0 0 4px}
+.lead{color:var(--muted);margin:0 0 20px}
+h2{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:30px 0 10px}
+p{margin:0 0 10px}
+a{color:var(--accent)}
+ol,ul{margin:0 0 10px;padding-left:22px}
+li{margin:2px 0}
+b.path{font-weight:600;background:var(--card);border:1px solid var(--line);border-radius:6px;padding:0 6px;white-space:nowrap}
+details{border:1px solid var(--line);border-radius:12px;margin:0 0 10px;background:var(--card)}
+summary{cursor:pointer;padding:14px 16px;font-weight:650;list-style:none;display:flex;gap:10px;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";margin-left:auto;color:var(--accent);font-weight:700}
+details[open] summary::after{content:"–"}
+details>div{padding:0 16px 12px}
+.search{width:100%;font:16px system-ui,sans-serif;padding:12px 14px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--fg);margin:0 0 8px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 6px}
+.chips a{font-size:14px;text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:5px 12px;color:var(--fg)}
+.note{font-size:14px;color:var(--muted)}
+.topbar{display:flex;align-items:center;gap:10px;margin-bottom:20px}
+.topbar img{width:30px;height:30px;border-radius:7px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:.08em;color:var(--accent);font-size:13px;text-decoration:none}
+.home{margin-left:auto;font-size:14px;color:var(--muted);text-decoration:none;border:1px solid var(--line);border-radius:8px;padding:6px 12px}
+.home:hover{color:var(--fg)}
+.none{display:none;color:var(--muted)}
+</style>
+</head>
+<body>
+<main>
+<div class="topbar"><a class="brand" href="index.html"><img src="assets/hero-icon.png" alt="HERO Media Player">HERO MEDIA PLAYER</a><a class="home" href="index.html">← Home</a></div>
+<h1>Help And Quick Fixes</h1>
+<p class="lead">Most problems are fixed with one setting. Find yours below. The steps are for Android phones, tablets and Android TV. In HERO, <b class="path">Settings</b> has these tabs: Video, Audio, Playback, Subtitles, Devices and Advanced.</p>
+
+<input class="search" id="q" type="search" placeholder="Search: no sound, TrueHD, stutter, Drive, subtitles…" aria-label="Search help">
+<div class="chips">
+  <a href="#sound">Sound</a><a href="#video">Video</a><a href="#tv">Android TV</a><a href="#drive">Google Drive</a><a href="#bluray">Blu-ray</a><a href="#subs">Subtitles</a><a href="#links">Network &amp; Links</a><a href="#playback">Playback</a><a href="#pro">HERO Pro</a><a href="#pc">PC &amp; Mac</a><a href="#log">Send A Log</a>
+</div>
+<p class="none" id="none">Nothing found. Try another word, or <a href="#log">send us a log</a>.</p>
+
+<h2 id="sound">Sound</h2>
+<details id="no-sound"><summary>No sound, or "TrueHD / DTS not supported"</summary><div>
+<p>Many TVs and phones cannot play Dolby TrueHD, DTS or DTS-HD by themselves. HERO can turn them into normal sound for you:</p>
+<ol>
+<li>Open <b class="path">Settings › Devices</b> and go down to <b>Audio Output</b>.</li>
+<li>Turn <b>Passthrough: Dolby / DTS to soundbar or receiver</b> <b>off</b>.</li>
+<li>Close the video and play it again.</li>
+</ol>
+<p>Still silent? Set <b>Output channels</b> to <b>Stereo</b> on the same page, or pick another audio track in the player (Dolby Digital / AC3 works almost everywhere).</p>
+<p class="note">Have a soundbar or AV receiver on HDMI ARC / eARC? Then turn Passthrough on, so the soundbar decodes Dolby and DTS itself (Atmos stays Atmos).</p>
+</div></details>
+<details id="sound-sync"><summary>Sound is ahead of or behind the picture</summary><div>
+<p>Open <b class="path">Settings › Audio › Output Level &amp; Sync</b> and change <b>Audio delay</b>. Positive values make the sound later (use it when the sound comes too early). You can also change it while the video plays, from the audio button in the player.</p>
+</div></details>
+<details id="sound-low"><summary>Sound is too low, or voices are hard to hear</summary><div>
+<p>In the player, open the audio button: raise <b>Volume</b> above 100% (up to 200%) and use <b>Dialogue</b> boost. The same controls are in <b class="path">Settings › Audio</b>.</p>
+</div></details>
+
+<h2 id="video">Video</h2>
+<details id="no-picture"><summary>Black screen, green screen or "cannot play"</summary><div>
+<p>Switch the decoder: tap <b>HW / SW</b> at the top of the player, or open <b class="path">Settings › Playback › Decoder</b> and choose <b>SW – HERO Engine (software)</b>. It applies from the next video.</p>
+<p class="note">HW is best for battery and real HDR. SW plays almost everything, including 10-bit anime, old formats and damaged files.</p>
+</div></details>
+<details id="slow"><summary>Video stutters, freezes or drops frames</summary><div>
+<ul>
+<li>4K or high-bitrate files on an older phone: try the other decoder (<b>HW / SW</b> button in the player).</li>
+<li>Turn <b>Enhance</b> and <b>Denoise</b> off in <b class="path">Settings › Video</b>. They need a strong GPU.</li>
+<li>Playing over Wi-Fi or Google Drive: a slow connection makes big files wait. Try a smaller file or move closer to the router.</li>
+<li>On Android TV, see <a href="#tv-judder">Picture judders on TV</a>.</li>
+</ul>
+</div></details>
+<details id="black-bars"><summary>Black bars, wrong size or stretched picture</summary><div>
+<p>Tap the zoom button in the player to switch Fit, Fill, Stretch, 100%, 16:9, 4:3 and 21:9. Pinch to zoom on a phone. For automatic cropping, turn on <b class="path">Settings › Video › Remove Black Bars (Auto)</b>.</p>
+</div></details>
+
+<h2 id="tv">Android TV</h2>
+<details id="tv-judder"><summary>Picture judders or is not smooth on TV (films, .m2ts)</summary><div>
+<p>Films are made at 24 frames per second, while most TVs run at 60 Hz. When they do not match, motion jerks a little, most of all when the camera pans.</p>
+<ol>
+<li>In HERO: <b class="path">Settings › Video › Match the screen to the video's frame rate</b> → <b>Always</b>.</li>
+<li>In your TV's own settings, turn on <b>Match content frame rate</b> (sometimes called Auto frame rate). The name depends on the TV.</li>
+</ol>
+<p class="note">With "Always" the screen may go black for a second when a video starts. That is the TV switching to the film's frame rate.</p>
+</div></details>
+<details id="tv-drive"><summary>Sign in to Google Drive on the TV</summary><div>
+<p>Google does not allow Drive sign-in with a TV remote, so you sign the TV in once from your phone:</p>
+<ol>
+<li>On the TV, open <b>Google Drive</b> in HERO. It shows a code.</li>
+<li>On your phone (same Wi-Fi), open HERO › <b>Google Drive</b> › <b>Sign In On TV</b> and enter that code.</li>
+<li>After that the TV opens your Drive by itself.</li>
+</ol>
+<p class="note">Quick way: in HERO on the phone, pick a Drive video and choose <b>Play On TV</b> – it plays on the TV straight from Google. Shared Drive links also play on the TV without signing in.</p>
+</div></details>
+<details id="tv-remote"><summary>The remote does not reach a button</summary><div>
+<p>Use the arrow keys to move and OK to press. In long pages (like Media Info) press down to scroll. If a button cannot be reached, <a href="#log">send us a log</a> and tell us which screen it was.</p>
+</div></details>
+
+<h2 id="drive">Google Drive</h2>
+<details id="drive-play"><summary>Play videos from Google Drive</summary><div>
+<p>On the home screen tap <b>Google Drive</b> › <b>Sign in with Google</b>. Your My Drive, Shared with me and Shared drives appear like normal folders. Big 4K files start right away, with no download. HERO only reads the videos you choose and never changes or deletes your files.</p>
+</div></details>
+<details id="drive-slow"><summary>Drive video buffers or seeking is slow</summary><div>
+<p>Google Drive limits how fast very big files can be read. Use a fast, stable connection (5 GHz Wi-Fi or cable). Update HERO to the newest version from Google Play: seeking in Drive videos was improved.</p>
+</div></details>
+<details id="drive-offline"><summary>Watch without internet (Save Offline)</summary><div>
+<p>While a Drive or network video plays, open the player menu and choose <b>Save Offline</b> (it is at the top). The file downloads to the phone with a notification you can pause or resume. To use only Wi-Fi, turn on <b class="path">Settings › Playback › Save Offline › Only On Wi-Fi</b>.</p>
+</div></details>
+
+<h2 id="bluray">Blu-ray</h2>
+<details id="bluray-play"><summary>Play a Blu-ray .iso or BDMV folder</summary><div>
+<p>Just open the .iso file or the folder that contains <b>BDMV</b> – from the phone, Google Drive or a network folder. HERO shows a simple disc menu: Main Movie, other titles, chapters and the disc's audio languages.</p>
+<p class="note">Blu-ray sound is often Dolby TrueHD or DTS-HD. If there is no sound, see <a href="#no-sound">No sound</a>.</p>
+</div></details>
+
+<h2 id="subs">Subtitles</h2>
+<details id="subs-none"><summary>Subtitles don't show</summary><div>
+<p>In the player, open the subtitle button and pick a track. To load a file, choose <b>Load subtitle file…</b>. To show subtitles every time, turn on <b class="path">Settings › Subtitles › Show subtitles automatically</b>.</p>
+</div></details>
+<details id="subs-text"><summary>Subtitles show strange letters (Hindi, Arabic and others)</summary><div>
+<p>Change <b class="path">Settings › Subtitles › Text encoding</b> to the subtitle's language.</p>
+</div></details>
+<details id="subs-ai"><summary>No subtitles for my video – AI subtitles</summary><div>
+<p>In the player, open the subtitle button and choose <b>Generate captions (AI)</b>. HERO writes subtitles on your phone, even offline, and can translate them. You can also use <b>Find subtitles online</b>.</p>
+</div></details>
+
+<h2 id="links">Network &amp; Links</h2>
+<details id="links-pc"><summary>Play from a PC or NAS (Windows share, WebDAV, FTP)</summary><div>
+<p>On the home screen open <b>Network folders</b> › <b>Add a PC / NAS</b>, enter the address, user name and password of the share. The PC must be on and on the same Wi-Fi.</p>
+</div></details>
+<details id="links-add"><summary>Open a stream link or IPTV playlist</summary><div>
+<p>Open <b>My Links</b> › <b>Add Link</b> and paste the address. Some links need a User-Agent, Referer, Cookie or keys – the Add Link form has fields for them. HERO does not provide any channels or content; play only what you have the right to watch.</p>
+</div></details>
+
+<h2 id="pro">HERO Pro</h2>
+<details id="pro-buy"><summary>Remove ads with HERO Pro</summary><div>
+<p>HERO Pro is a one-time purchase through Google Play that removes ads. Find it in <b class="path">Settings › Advanced › HERO Pro</b>.</p>
+</div></details>
+<details id="pro-restore"><summary>I bought HERO Pro but still see ads</summary><div>
+<p>Use the same Google account on the device as when you bought it, keep the internet on and restart HERO. Pro comes back by itself on every device with that Google account. Still ads? <a href="#log">Contact us</a> with your Google Play order number (GPA.…).</p>
+</div></details>
+
+<h2 id="playback">Playback</h2>
+<details id="pb-background"><summary>Keep playing with the screen off or in other apps</summary><div>
+<p>Turn on <b class="path">Settings › Playback › Background play</b>. The sound keeps playing when you press Home or lock the screen, and a notification lets you pause, play and skip.</p>
+</div></details>
+<details id="pb-pip"><summary>Small floating window (Picture-in-Picture)</summary><div>
+<p>Turn on <b class="path">Settings › Playback › Picture-in-picture</b>. When you press Home during a video, it keeps playing in a small window. With Background play on and Picture-in-picture off, only the sound continues.</p>
+</div></details>
+<details id="pb-resume"><summary>Resume, next episode and Skip Intro</summary><div>
+<p>In <b class="path">Settings › Playback</b>: <b>Resume where I left off</b>, <b>Play the next playlist item automatically</b>, and <b>Skip Intro / Skip Ending buttons</b> (with <b>Find anime skip times online</b> for anime). Resume also works for Google Drive and online links.</p>
+</div></details>
+<details id="pb-gestures"><summary>Swipe for volume, brightness and seeking</summary><div>
+<p>Swipe left/right to seek, up/down on the right for volume and on the left for brightness, pinch to zoom. Turn it on or off in <b class="path">Settings › Playback › Swipe gestures</b>.</p>
+</div></details>
+<details id="pb-hdr"><summary>HDR or Dolby Vision looks too dark or washed out</summary><div>
+<p>Open <b class="path">Settings › Video › Display &amp; HDR</b> and set <b>HDR output</b> to Auto. On a screen without HDR, HERO converts the picture to normal colours. Colour Mode <b>Auto Display</b> is the best start; <b>Original</b> shows the file exactly as it is.</p>
+</div></details>
+<details id="pb-cast"><summary>Cast to a TV (Chromecast / Google TV)</summary><div>
+<p>Tap the cast icon in the player while the phone and the TV are on the same Wi-Fi, then pick your TV.</p>
+</div></details>
+<details id="pb-look"><summary>Language, AMOLED black and accent colour</summary><div>
+<p>In <b class="path">Settings › Advanced › Interface</b> choose the app language (15 languages, including Hindi), <b>AMOLED black</b> and the <b>Accent colour</b>. Movie and series posters can also be turned off there.</p>
+</div></details>
+
+<h2 id="pc">Windows, Mac And Linux</h2>
+<details id="pc-download"><summary>Download HERO for the computer</summary><div>
+<p>Get it free, with no ads, from <a href="https://download.heroplayer.app/">download.heroplayer.app</a>. Windows 10 and 11 (64-bit), macOS 11 or newer (Apple Silicon and Intel), and Linux (Ubuntu 22.04+ / Debian 12+).</p>
+</div></details>
+<details id="pc-warning"><summary>"Windows protected your PC" or "macOS cannot check HERO"</summary><div>
+<p>HERO is new and not signed yet, so the computer warns once.</p>
+<ul>
+<li><b>Windows:</b> click <b>More info</b>, then <b>Run anyway</b>.</li>
+<li><b>macOS 15 or newer:</b> open System Settings › Privacy &amp; Security and click <b>Open Anyway</b>. Older macOS: right-click HERO and choose <b>Open</b>.</li>
+<li><b>Linux AppImage:</b> right-click › Properties › allow running as a program, or run <code>chmod +x</code> on it.</li>
+</ul>
+<p class="note">Download HERO only from Google Play or heroplayer.app.</p>
+</div></details>
+
+<h2 id="log">Still Not Fixed? Send A Log</h2>
+<details id="log-send" open><summary>How to send a log</summary><div>
+<ol>
+<li>Play the video until the problem happens.</li>
+<li>Open <b class="path">Settings › Advanced › Diagnostics</b> and tap <b>Share Log</b>.</li>
+<li>Send it to us on <a href="https://t.me/heromediaplayer">Telegram</a> or by email to <a href="mailto:heromedialabs.app@gmail.com">heromedialabs.app@gmail.com</a>, with your phone or TV model and what went wrong.</li>
+</ol>
+<p class="note">The log stays on your device until you share it. It contains technical playback details, not your videos.</p>
+</div></details>
+</main>
+<script>
+(function(){
+  var q=document.getElementById('q'), none=document.getElementById('none');
+  var items=[].slice.call(document.querySelectorAll('details'));
+  var heads=[].slice.call(document.querySelectorAll('h2'));
+  function run(){
+    var t=(q.value||'').toLowerCase().trim(), shown=0;
+    items.forEach(function(d){
+      var hit=!t||d.textContent.toLowerCase().indexOf(t)>=0;
+      d.style.display=hit?'':'none'; if(hit)shown++;
+      if(t&&hit)d.open=true;
+    });
+    heads.forEach(function(h){
+      var n=h.nextElementSibling, any=false;
+      while(n&&n.tagName==='DETAILS'){ if(n.style.display!=='none')any=true; n=n.nextElementSibling; }
+      h.style.display=(!t||any)?'':'none';
+    });
+    none.style.display=shown?'none':'block';
+  }
+  q.addEventListener('input',run);
+  if(location.hash){var el=document.querySelector(location.hash); if(el&&el.tagName==='DETAILS')el.open=true;}
+})();
+</script>
+</body>
+</html>

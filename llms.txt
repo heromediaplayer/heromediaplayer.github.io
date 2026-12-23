@@ -30,6 +30,7 @@
 - X: https://x.com/HEROMediaPlayer
 - Reddit: https://www.reddit.com/r/HeroMediaPlayer/
 - Website: https://heroplayer.app/
+- Help and quick fixes (no sound / TrueHD, TV judder, Google Drive, Blu-ray, subtitles, logs): https://heroplayer.app/help.html
 - Privacy policy: https://heroplayer.app/privacy.html
 - Terms of service: https://heroplayer.app/terms.html
 - Contact: heromedialabs.app@gmail.com
