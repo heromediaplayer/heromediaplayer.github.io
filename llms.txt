@@ -21,6 +21,7 @@
 
 ## Links
 - Google Play (Android, Android TV): https://play.google.com/store/apps/details?id=com.orghero.hero
+- WhatsApp channel (updates): https://whatsapp.com/channel/0029Vb9f71zJJhzRZAEs1e27
 - Website: https://heroplayer.app/
 - Privacy policy: https://heroplayer.app/privacy.html
 - Terms of service: https://heroplayer.app/terms.html
