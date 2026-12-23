@@ -211,6 +211,11 @@ details>div{padding:0 16px 12px}
 <details id="pb-hdr"><summary>HDR or Dolby Vision looks too dark or washed out</summary><div>
 <p>Open <b class="path">Settings › Video › Display &amp; HDR</b> and set <b>HDR output</b> to Auto. On a screen without HDR, HERO converts the picture to normal colours. Colour Mode <b>Auto Display</b> is the best start; <b>Original</b> shows the file exactly as it is.</p>
 </div></details>
+<details id="pb-tonemap"><summary>HDR film: dark scenes look gray, faces look too strong</summary><div>
+<p>This can happen when an HDR film is converted for a screen without HDR (tone mapping).</p>
+<p>1. In <b class="path">Settings › Video</b> set Colour Mode <b>Auto Display</b> and HDR output <b>Auto</b>, and turn <b>Enhance</b>, <b>Denoise</b> and <b>Deband</b> off. If your screen has HDR, the film now plays in real HDR, without conversion.<br>2. Screen without HDR? Set Colour Mode to <b>Manual</b>, then <b>Gamma 0.92</b> and <b>Saturation 0.90</b>. Lower Gamma makes dark scenes darker, lower Saturation makes faces calmer.<br>3. Tap <b>HW / SW</b> at the top of the player and compare: on some devices one of them has better colours.<br>4. Android 13 or newer: <b>HDR in the HERO renderer</b> → <b>Ask the decoder for SDR</b>, then open the film again.<br>5. Android TV without HDR: set HDR output to <b>Off</b>, so HERO converts the colours and not the TV.</p>
+<p class="note">Back to normal: Colour Mode Auto Display. Still wrong? Send us your phone or TV model, a screenshot and a log.</p>
+</div></details>
 <details id="pb-cast"><summary>Cast to a TV (Chromecast / Google TV)</summary><div>
 <p>Tap the cast icon in the player while the phone and the TV are on the same Wi-Fi, then pick your TV.</p>
 </div></details>
