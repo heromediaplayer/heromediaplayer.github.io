@@ -20,6 +20,7 @@
 - Free on every platform. On Android a one-time HERO Pro purchase removes ads. iOS and desktop have no ads.
 
 ## Links
+- Google Play (Android, Android TV): https://play.google.com/store/apps/details?id=com.orghero.hero
 - Website: https://heroplayer.app/
 - Privacy policy: https://heroplayer.app/privacy.html
 - Terms of service: https://heroplayer.app/terms.html
