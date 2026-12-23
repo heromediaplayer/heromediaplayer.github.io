@@ -1,9 +1,9 @@
 # HERO Media Player
 
-> HERO Media Player is a free video player for Android, Android TV, iPhone, iPad, Windows, macOS and Linux. It streams videos directly from Google Drive with no download, shows movie and series posters, plays every format with real HDR and Dolby Vision, Dolby and DTS sound, offline on-device AI subtitles, IPTV and styled anime subtitles. HERO is a player only — it does not provide, host or link to any movies, channels or streams. Developed by HERO Media Labs.
+> HERO Media Player is a free video player for Android, Android TV, iPhone, iPad, Windows, macOS and Linux. It streams videos directly from Google Drive instantly, shows movie and series posters, plays every format with real HDR and Dolby Vision, Dolby and DTS sound, offline on-device AI subtitles, IPTV and styled anime subtitles. HERO is a player only — it does not provide, host or link to any movies, channels or streams. Developed by HERO Media Labs.
 
 ## Key features
-- Google Drive streaming (sign in with Google, play from My Drive and Shared drives, no download; read-only access to only the files you choose)
+- Google Drive streaming (sign in with Google, play from My Drive and Shared drives, starts instantly; read-only access to only the files you choose)
 - Movie and series posters, ratings and episode info in the library
 - Plays 500+ formats: 4K, HDR10, HLG, Dolby Vision, AV1, H.266, ProRes, WMV, RMVB, VOB, Blu-ray M2TS
 - Cinema sound: Dolby Atmos, TrueHD and DTS-HD passthrough, 10-band EQ, dialogue boost, volume boost to 200%
@@ -12,7 +12,7 @@
 - IPTV and M3U playlists; styled ASS/SSA anime subtitles; skip intro and ending; resume and smart playback
 - Blu-ray discs: .iso images and BDMV folders with a simple Blu-ray menu (titles, chapters, disc languages)
 - Protected DASH / HLS links with Widevine, PlayReady or ClearKey; per-link User-Agent, Referer, Origin and Cookie
-- Save Offline (download a video to the phone); send a video from phone to TV; resume for cloud and online links
+- Save Offline (keep a video on the phone to watch without internet); send a video from phone to TV; resume for cloud and online links
 - Zoom and automatic black-bar removal, playback speed, screenshots, favourites and library sorting, full media info
 - Works the same on phone, tablet, Android TV, Chromebook, iPhone and desktop
 
@@ -21,7 +21,7 @@
 
 ## Links
 - Google Play (Android, Android TV): https://play.google.com/store/apps/details?id=com.orghero.hero
-- Windows, macOS and Linux download (version 1.1.2, free, no ads): https://download.heroplayer.app/
+- Windows, macOS and Linux app (version 1.1.2, free, no ads): https://download.heroplayer.app/
 - Telegram channel (updates): https://t.me/heromediaplayer
 - Telegram help bot (quick fixes, contact the developer): https://t.me/HEROPlayerHelp_bot
 - WhatsApp channel (updates): https://whatsapp.com/channel/0029Vb9f71zJJhzRZAEs1e27
