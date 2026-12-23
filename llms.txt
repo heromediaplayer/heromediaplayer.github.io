@@ -21,7 +21,13 @@
 
 ## Links
 - Google Play (Android, Android TV): https://play.google.com/store/apps/details?id=com.orghero.hero
+- Telegram channel (updates, help): https://t.me/heromediaplayer
 - WhatsApp channel (updates): https://whatsapp.com/channel/0029Vb9f71zJJhzRZAEs1e27
+- YouTube: https://www.youtube.com/@HeroMediaPlayer
+- Instagram: https://www.instagram.com/heromediaplayer/
+- Facebook: https://www.facebook.com/heromediaplayer/
+- X: https://x.com/HEROMediaPlayer
+- Reddit: https://www.reddit.com/r/HeroMediaPlayer/
 - Website: https://heroplayer.app/
 - Privacy policy: https://heroplayer.app/privacy.html
 - Terms of service: https://heroplayer.app/terms.html
