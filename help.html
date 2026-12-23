@@ -45,7 +45,7 @@ details>div{padding:0 16px 12px}
 <h1>Help And Quick Fixes</h1>
 <p class="lead">Most problems are fixed with one setting. Find yours below. The steps are for Android phones, tablets and Android TV. In HERO, <b class="path">Settings</b> has these tabs: Video, Audio, Playback, Subtitles, Devices and Advanced.</p>
 
-<input class="search" id="q" type="search" placeholder="Search: no sound, TrueHD, stutter, Drive, subtitles…" aria-label="Search help">
+<input class="search" id="q" type="search" placeholder="Search: no sound, TrueHD, crackle, 10-bit, buffering, Drive, subtitles…" aria-label="Search help">
 <div class="chips">
   <a href="#sound">Sound</a><a href="#video">Video</a><a href="#tv">Android TV</a><a href="#drive">Google Drive</a><a href="#bluray">Blu-ray</a><a href="#subs">Subtitles</a><a href="#links">Network &amp; Links</a><a href="#playback">Playback</a><a href="#pro">HERO Pro</a><a href="#pc">PC &amp; Mac</a><a href="#log">Send A Log</a>
 </div>
@@ -61,6 +61,16 @@ details>div{padding:0 16px 12px}
 </ol>
 <p>Still silent? Set <b>Output channels</b> to <b>Stereo</b> on the same page, or pick another audio track in the player (Dolby Digital / AC3 works almost everywhere).</p>
 <p class="note">Have a soundbar or AV receiver on HDMI ARC / eARC? Then turn Passthrough on, so the soundbar decodes Dolby and DTS itself (Atmos stays Atmos).</p>
+</div></details>
+<details id="crackle"><summary>Sound crackles, pops or breaks up</summary><div>
+<ol>
+<li>Keep the player <b>Volume at 100% or lower</b>. Above 100% is a boost and can distort loud scenes.</li>
+<li>Open <b class="path">Settings › Audio</b> and choose Audio Mode <b>Auto</b> (the lightest processing).</li>
+<li>Crackle only on some videos (often 10-bit, 4K or HEVC)? The phone or TV is too busy decoding the picture. Tap <b>HW / SW</b> in the player and try <b>HW</b>, and turn <b>Enhance</b> and <b>Denoise</b> off in <b class="path">Settings › Video</b>.</li>
+<li>On a TV or with a soundbar: in <b class="path">Settings › Devices</b> try <b>Passthrough</b> the other way (on → off, or off → on) and set <b>Output channels</b> to <b>Stereo</b>.</li>
+<li>Bluetooth headphones or speaker: move closer, or test once with the phone speaker.</li>
+</ol>
+<p class="note">Still crackling? <a href="#log">Send us a log</a> right after it happens, and tell us the phone or TV model.</p>
 </div></details>
 <details id="sound-sync"><summary>Sound is ahead of or behind the picture</summary><div>
 <p>Open <b class="path">Settings › Audio › Output Level &amp; Sync</b> and change <b>Audio delay</b>. Positive values make the sound later (use it when the sound comes too early). You can also change it while the video plays, from the audio button in the player.</p>
@@ -81,6 +91,19 @@ details>div{padding:0 16px 12px}
 <li>Playing over Wi-Fi or Google Drive: a slow connection makes big files wait. Try a smaller file or move closer to the router.</li>
 <li>On Android TV, see <a href="#tv-judder">Picture judders on TV</a>.</li>
 </ul>
+</div></details>
+<details id="tenbit"><summary>10-bit / anime / 4K HEVC video buffers, lags or stutters</summary><div>
+<p>10-bit (Hi10P) anime and 4K HEVC need a lot of power to decode. HERO picks the decoder by itself; if it still lags:</p>
+<ol>
+<li>Tap <b>HW / SW</b> at the top of the player. <b>HW</b> (the phone's chip) is fastest when the phone supports the file; <b>SW</b> (HERO Engine) plays files the chip cannot, but needs a strong processor.</li>
+<li>Turn <b>Enhance</b>, <b>Denoise</b> and <b>Deband</b> off in <b class="path">Settings › Video</b>.</li>
+<li>Playing from Google Drive, a PC or a link? Raise <b class="path">Settings › Playback › Network Streams › Network buffer</b> (for example 10–20 s) so more video loads before it plays.</li>
+<li>Big remux files (40 GB+) that pause: raise <b class="path">Settings › Advanced › Performance › Demux buffer limit</b> (for example 256 MB).</li>
+</ol>
+<p class="note">Very old or low-cost phones and TVs may not play 10-bit 4K smoothly in any player. Try a 1080p or 8-bit version of the file.</p>
+</div></details>
+<details id="buffering"><summary>Online or Drive video keeps buffering</summary><div>
+<p>Raise <b class="path">Settings › Playback › Network Streams › Network buffer</b> (for example 10–20 s). It applies to the next video or link. A 5 GHz Wi-Fi or cable connection helps a lot with 4K files.</p>
 </div></details>
 <details id="black-bars"><summary>Black bars, wrong size or stretched picture</summary><div>
 <p>Tap the zoom button in the player to switch Fit, Fill, Stretch, 100%, 16:9, 4:3 and 21:9. Pinch to zoom on a phone. For automatic cropping, turn on <b class="path">Settings › Video › Remove Black Bars (Auto)</b>.</p>
